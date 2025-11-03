@@ -1,0 +1,890 @@
+body{
+    padding : 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+.container{
+    height: 100vh;
+    width: 100%;
+}
+.navbar{
+    height: 15%;
+    width: 92%;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+
+}
+.list{
+    height: 100%;
+    width: 60%;
+    justify-content: flex-end;
+    display: flex;
+}
+.list li{
+    list-style: none;
+    margin: 20px;
+    font-size: 18px;
+    margin-top: 12px;
+    margin-left: px;
+}
+.list button{
+    margin: 20px;
+    height: 40%;
+    width: 20%;
+    border-radius: 40px;
+    border: none;
+    background-color: orangered;
+    font-size: 20px;
+    color: white;
+    margin-top: -6px;
+    
+}
+.page1{
+    height: 85%;
+    width: 100%;
+    display: flex;
+}
+.left{
+    height: 100%;
+    width: 50%;
+}
+.left h3{
+    margin-left: 120px;
+    font-size: 30px;
+}
+.left h1{
+margin-left: 120px;
+font-size: 50px;
+}
+.left h1{
+margin-left: 120px;
+}
+.left p{
+margin-left: 120px;
+font-size: 30px;
+}
+.left button{
+width: 30%;
+height: 8%;
+background-color: orangered;
+border: none;
+border-radius: 40px;
+color: rgb(255, 255, 255);
+margin-left: 120px;
+font-size: 20px;
+}
+.left h6{
+margin-left: 120px;
+font-size: 20px;
+margin-top: 10px;
+}
+.right{
+    height: 100%;
+    width: 50%;
+    
+}
+.right video{
+    height: 65%;
+    width: 70%;
+    border-radius: 40px;
+    margin-left: 120px;
+}
+
+.page2{
+    height: 130vh;
+    width: 100%;  
+}
+
+.container3{
+    height: 50%;
+    width: 100%;
+    display: flex;
+}
+.images{
+    height: 90%;
+    width: 100%;
+    margin-top: 0px;
+    display: flex;
+}
+.images h1{
+    font-size: 40px;
+    white-space: nowrap;
+    margin-left: 120px;
+    margin-top: 0px;
+}
+.deco{
+        height: 90%;
+    width: 100%;
+    display: flex;
+    margin-top: 70px;
+    margin-left: -700px;
+}
+
+
+.photo1 img{
+    height: 85%;
+    width: 72%;
+    margin-top: 0px;
+    margin-left: 120px; 
+}
+
+.photo1 h2{
+    margin-top: 0px;
+    color: rgb(77, 75, 75);
+    font-weight: 500;
+    margin-left: 120px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.photo1 p{
+    margin-left: 120px;
+    margin-top: -12px;
+    color: rgb(77, 75, 75);
+    font-weight: 300;
+    font-size: 17px;
+
+}
+
+.photo2 img{
+  height: 85%;
+    width: 90%;
+    margin-top: 0px;
+    margin-left: 15px;
+    
+  
+}
+
+.photo2 h2{
+    margin-top: 10px;
+    color: rgb(77, 75, 75);
+    font-weight: 500;
+    margin-left: 15px;
+    font-weight: bold;
+}
+.photo2 p{
+  margin-left: 15px;
+    margin-top: -15px;
+    color: rgb(77, 75, 75);
+    font-weight: 300;
+    font-size: 17px;
+}
+.photo3 img{
+      height: 85%;
+    width: 90%;
+    margin-top: 0px;
+    margin-left: 8px;
+  
+   
+}
+.photo3 h2{
+ margin-top: 10px;
+    color: rgb(77, 75, 75);
+    font-weight: 500;
+    margin-left: 10px;
+    font-weight: bold;
+}
+.photo3 p{
+    margin-left: 10px;
+    margin-top: -15px;
+    color: rgb(77, 75, 75);
+    font-weight: 300;
+    font-size: 17px;
+}
+.photo4 img{
+     height: 85%;
+    width: 90%;
+    margin-top: 0px;
+    margin-left: 8px;
+
+}
+.photo4 h2{
+  margin-top: 10px;
+    color: rgb(77, 75, 75);
+    font-weight: 500;
+    margin-left: 10px;
+    font-weight: bold;
+}
+.photo4 p{
+   margin-left: 10px;
+    margin-top: -15px;
+    color: rgb(77, 75, 75);
+    font-weight: 300;
+    font-size: 17px;
+}
+
+.container2{
+    display: flex;
+    height: 50%;
+    width: 100%;
+}
+.fam1{
+    height: 90%;
+    width: 27%;
+    margin-left: 120px;
+}
+.fam1 img{
+     height: 100%;
+    width: 100%;
+}
+.fam2{
+    height: 90%;
+    width: 73%;
+    margin-left: 0px;
+}
+.fam2 h2{
+    margin-top: 70px;
+     color: rgb(77, 75, 75);
+     font-weight: 900;
+     font-size: 45px;
+     text-decoration: underline;
+     text-decoration-color: bisque;
+     margin-left: 50px;
+     white-space: nowrap;
+     margin-bottom: 0px;
+}
+.fam2 p{
+    
+    margin-top: 30px;
+     color: rgb(77, 75, 75);
+     font-weight: 300;
+     font-size: 21px;
+    margin-left: 50px;
+    
+}
+.fam2 ol{
+     
+    margin-top: 30px;
+    margin-left: 50px;
+     color: rgb(77, 75, 75);
+     font-size: 20px;
+
+}
+.fam2 button{
+    width: 150px;
+    height: 15px;
+    border: none;
+    border-radius: 40px;
+    margin-left: 50px;
+    margin-top: 42px;
+}
+.page3{
+    height: 300vh;
+    width: 100%;
+}
+.container4{
+    height: 50%;
+    width: 100%;
+    display: flex;
+}
+.cooking{
+    display: flex contents;
+    height: 220px;
+    margin-left: 120px;
+}
+.cookingh1{
+    text-decoration: underline;
+    text-decoration-thickness: 6px;
+    text-decoration-color: rgb(250, 192, 104);
+    color: rgb(71, 69, 69);
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 0px;
+   
+}
+.cookingp{
+    color: rgb(71, 69, 69);
+    font-size: 18px;
+    margin-top: -20px;
+}
+.cookingb button{
+    width: 220px;
+    height: 60px;
+    background-color: orangered;
+    color: white;
+    border: none;
+    border-radius: 40px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.cookingb button :hover{
+    background-color: rgb(46, 45, 45);
+    transition-duration: 1s;
+}
+.foods{
+    height: 400px;
+    width: 1300px;
+    margin-top: 20px;
+    display: flex;
+    margin-left: 0px;
+}
+.foodhp1{
+    margin-top: -120px;
+    margin-left: 20px;
+    height: 0px;
+    width: 220px;
+}
+.foodhp1 h1{
+    color: grey;
+    margin-bottom: 0px;
+    background-color: white;
+    position: relative;
+
+}
+.foodhp1 p{
+    color: white;
+    margin-top: 7px;
+    font-weight: 900;
+    font-size: 20px;
+}
+.food2{
+    margin-left: 20px;
+}
+.foodhp2{
+    margin-top: -120px;
+    margin-left: 20px;
+    height: 0px;
+    width: 220px;
+}
+.foodhp2 h1{
+    color: grey;
+    margin-bottom: 0px;
+    background-color: white;
+    position: relative;
+
+}
+.foodhp2 p{
+    color: white;
+    margin-top: 7px;
+    font-weight: 900;
+    font-size: 20px;
+}
+.food3{
+    margin-left: -20px;
+}
+.foodhp3{
+    margin-top: -120px;
+    margin-left: 20px;
+    height: 0px;
+    width: 210px;
+}
+.foodhp3 h1{
+    color: grey;
+    margin-bottom: 0px;
+    background-color: white;
+    position: relative;
+
+}
+.foodhp3 p{
+    color: white;
+    margin-top: 7px;
+    font-weight: 900;
+    font-size: 20px;
+}
+.food4{
+    margin-left: 20px;
+}
+.foodhp4{
+    margin-top: -120px;
+    margin-left: 20px;
+    height: 0px;
+    width: 210px;
+}
+.foodhp4 h1{
+    color: grey;
+    margin-bottom: 0px;
+    background-color: white;
+    position: relative;
+
+}
+.foodhp4 p{
+    color: white;
+    margin-top: 7px;
+    font-weight: 900;
+    font-size: 20px;
+}
+.addons{
+    height: 200px;
+    width: 1600px;
+    background-color: azure;
+    margin-top: 50px;
+    border: 1px solid;
+    border-color: grey;
+}
+.addons img{
+    margin-left: 902px;
+    margin-top:-170.6px;
+}
+.addonsback{
+    height: 30px;
+    width: 80px;
+    background-color: orangered;
+    margin-top: 40px;
+    margin-left: 90px;
+    color: white;
+    padding-left: 10px;
+    border: none;
+    border-radius: 4px;
+} 
+.addonssec h2{
+    margin-left: 90px;
+    margin-top: 6px;
+    color: rgb(73, 73, 73);
+    font-weight: 900;
+    font-size: 28px;
+}
+.addonssec p{
+     margin-left: 90px;
+     margin-top: -20px;
+     color: grey;
+     font-size: 18px;
+}
+.comment{
+    margin-top: 100px;
+    width: 1200px;
+    height: 500px;
+    display: flex;
+    
+}
+
+.c1 h1{
+    margin-left: 0px;
+    font-size: 40px;
+    color: rgb(233, 73, 15);
+    font-weight: 900;
+    text-decoration: underline;
+    text-decoration-color: rgb(250, 192, 104);
+    margin-top: 0px;
+    text-decoration-thickness: 6px;
+}
+.c1 p{
+     margin-left: 0px;
+     font-size: 28px;
+     font-weight: 400;
+     color: rgb(80, 76, 76);
+     margin-bottom: 0;
+     margin-top: -20px;
+}
+.c1 h3{
+     margin-left: 0px;
+     font-size: 20px;
+     font-weight: 900;
+     color: rgb(49, 47, 47);
+     margin-bottom: 0px;
+}
+.c2 button{
+     margin-left: -450px;
+     padding-left: 20px;
+     padding-right: 20px;
+     padding-top: 10px;
+     padding-bottom: 10px;
+     border-radius: 20px;
+     border: 1px solid;
+     cursor: pointer;
+     color: rgb(80, 76, 76);
+     font-size: 14px;
+     font-weight: 500;
+     margin-top: 150px;
+     margin-bottom: 0px;
+      
+     
+}
+.c3 button{
+     margin-left: -330px;
+     padding-left: 20px;
+     padding-right: 20px;
+     padding-top: 10px;
+     padding-bottom: 10px;
+     border-radius: 20px;
+     border: 1px solid;
+   margin-top: 150px;
+     cursor: pointer;
+     color: rgb(80, 76, 76);
+     font-size: 14px;
+     font-weight: 500;
+     
+}
+.c4 button{
+     margin-left: -235px;
+     padding-left: 20px;
+     padding-right: 20px;
+     padding-top: 10px;
+     padding-bottom: 10px;
+     border-radius: 20px;
+     border: 1px solid;
+    margin-top: 150px;
+     cursor: pointer;
+     color: rgb(80, 76, 76);
+     font-size: 14px;
+     font-weight: 500;
+}
+.c5 button{
+     margin-left: -140px;
+     padding-left: 20px;
+     padding-right: 20px;
+     padding-top: 10px;
+     padding-bottom: 10px;
+     border-radius: 20px;
+     border: 1px solid;
+     cursor: pointer;
+     color: rgb(80, 76, 76);
+     font-size: 14px;
+     margin-top: 150px;
+}
+.c6 button{
+     margin-left: -50px;
+     padding-left: 20px;
+     padding-right: 20px;
+     padding-top: 10px;
+     padding-bottom: 10px;
+     border-radius: 20px;
+     border: 1px solid;
+     margin-top: 150px;
+     color: rgb(80, 76, 76);
+     font-size: 14px;
+     font-weight: 500;
+}
+.c7 button{
+     margin-left: 10px;
+     padding-left: 20px;
+     padding-right: 20px;
+     padding-top: 10px;
+     padding-bottom: 10px;
+     border-radius: 20px;
+     border: 1px solid;
+     margin-top: 150px;
+     cursor: pointer;
+     color: rgb(80, 76, 76);
+     font-size: 14px;
+     font-weight: 500;
+}
+.c8 button{
+     margin-left: 10px;
+     padding-left: 20px;
+     padding-right: 20px;
+     padding-top: 10px;
+     padding-bottom: 10px;
+     border-radius: 20px;
+     border: 1px solid;
+     margin-top: 150px;
+     cursor: pointer;
+     color: rgb(80, 76, 76);
+     font-size: 14px;
+     font-weight: 500;
+}
+.cc1 button{
+     margin-left: -670px;
+     padding-left: 150px;
+     padding-right: 150px;
+     padding-top: 100px;
+     padding-bottom: 100px;
+     border-radius: 20px;
+     border: 1px solid;
+    margin-top: 210px;
+     background-color: blanchedalmond;
+     color: black;
+     cursor: pointer;
+}
+.cc2 button{
+     margin-left: -260px;
+     padding-left: 150px;
+     padding-right: 150px;
+     padding-top: 100px;
+     padding-bottom: 100px;
+     border-radius: 20px;
+     border: 1px solid;
+    margin-top: 210px;
+     background-color: blanchedalmond;
+     color: black;
+     cursor: pointer;
+}
+.cc3 button{
+     margin-left: 0px;
+     padding-left: 150px;
+     padding-right: 150px;
+     padding-top: 100px;
+     padding-bottom: 100px;
+     border-radius: 20px;
+     border: 1px solid;
+     margin-top: 210px;
+     background-color: blanchedalmond;
+     color: black;
+     cursor: pointer;
+
+}
+.bottomb{
+    height: 200px;
+    width: 1905px;
+    margin-left: -120px;
+    display: flex;
+    margin-top: -20px; 
+    background-color: aqua;
+}
+.cc4 button{
+   height: 100%;
+   width: 205.8%;
+    border: 10px;
+     margin-left: 0px;
+     background-color: orangered;
+     color: white;
+     cursor: pointer;
+     justify-content: center; 
+     display: flex; 
+}
+
+.cc4 p{
+    font-size: 8px;
+    font-size: 30px;
+    font-weight: 600;
+}
+.container5{
+    height: 600px;
+    width: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 450px;
+    
+}
+
+.heading{
+    display: flex;
+    justify-content: center;
+}
+.headie1{
+    height: 400px;
+    width: 600px;
+    background-color: aqua;
+    margin-top: 150px;
+    margin-bottom: 0px;
+}
+.headie1 h1{
+    
+     font-size: 40px;
+     color: gray;
+     text-decoration: underline;
+     text-decoration-color: burlywood;
+     text-decoration-thickness: 4px;
+     margin-top: 0px;
+     margin-left: 80px;
+}
+.headie1 button{
+   height: 40px;
+    width: 90px;
+     border-radius: 20px;
+     border: 1px;
+     background-color: rgb(231, 51, 51);
+     margin-top: 0px;
+     margin-left: 20px;
+     gap: 2px;
+}
+.qr{
+     height: 300px;
+      width: 800px;
+      margin-top: 50px;
+}
+
+.ss6{
+     height: 100%;
+     width: 100%;
+     background-color: rgb(239, 245, 245);
+     margin-top: -25px;
+}
+.ss6 img{
+    height: 70%;
+    width: 20%;
+    margin-left: 600px;
+    margin-top: -65px;
+}
+.ss6 h3{
+    font-size: 25px;
+}
+.ss6 p{
+    font-size: 18px;
+    margin-top: -20px;
+}
+.ss6 h6{
+    margin-top: -20px;
+    font-size: 20px;
+}
+.pic7{
+    height: 500px;
+    width: 1905px;
+    background-color: antiquewhite;
+    margin-top: 200px;
+    margin-left: -120px;
+    display: flex;
+}
+.pic7 h1{
+    margin-left: 200px;
+    white-space: nowrap;
+    margin-top: 150px;
+    font-size: 40px;
+    font-size: 900;
+}
+.pic7 ol{
+    margin-top: 200px;
+    margin-left: -340px;
+    white-space: nowrap;
+}
+.pic7right{
+    height: 100%;
+    width: 100%;
+}
+.pic7 button{
+   height: 10%;
+   width: 13%;
+   margin-top: 300px;
+   margin-left: -490px;
+   background-color: orangered;
+   color: white;
+   border: none;
+   border-radius: 40px;
+   font-size: 18px;
+   font-weight: 600;
+}
+.pic7a img{
+    height: 100%;
+    width: 90%;
+    margin-left: 391.5px;
+}
+.pic p{
+    margin-left: 300px;
+    margin-top:-40px;
+    margin: 40px;
+}
+.pic ol{
+margin-left: 300px;
+font-size: 15px;
+}
+.pic7 li{
+    font-size: 22px;
+    font-weight: 600;
+    color: rgb(68, 67, 67);
+    margin: 8px;
+}
+.pic button{
+    background-color: orangered;
+     margin-left: 300px;
+     height: 10%;
+     width: 15%;
+     color: white;
+     font-size: 22px;
+     font-weight: 600;
+     border: none;
+     border-radius: 40px;
+     cursor: pointer;
+     margin-top:-20px;
+}
+.page4{
+    height: 250%;
+    width: 106.7%;
+    background-color: aqu;
+    margin-left: -120px; 
+}
+.end{
+    height: 80px;
+    display: flex;
+    flex-direction: row;
+    width: 1905px;
+}
+.end img{
+    height: 100%;
+    width: 100%;
+    margin-top: 0px;
+    margin-left: 0px;
+}
+.helloo{
+    height: 80%;
+    width: 60%;
+    margin-top: -20px;
+}
+.hel{
+    height: 95%;
+    width: 100%;
+    display: flex;
+}
+.hel h2{
+    margin-top: 70px;
+    margin-left: 120px;
+    font-size: 35px;
+    white-space: nowrap;
+}
+.about{
+    display: flex;
+    margin-top: 160px;
+    height: 60%;
+    width: 20%;
+    margin-left: -160px;
+    
+}
+.about h4{
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 0px;
+}
+.about p{
+    margin-left: -140px;
+    margin-top: 20px;
+}
+.work{
+    display: flex;
+    margin-top: 160px;
+    height: 60%;
+    width: 20%;
+    margin-left: 0px;
+}
+.work h4{
+    margin-left: -60px;
+    margin-top: 0px;
+}
+.work p{
+    margin-left: -170px;
+    margin-top: 0px;
+}
+.con{
+    display: flex;
+    margin-top: 160px;
+    height: 60%;
+    width: 20%;
+    margin-left: 0px;
+}
+.con h4{
+    margin-left: -100px;
+    margin-top: 0px;
+}
+.con p{
+    margin-left: -150px;
+    margin-top: 0px;
+}
+.hel ol{
+    margin-top: 20px;
+    margin-left: -50px;
+    list-style: none;
+    color: grey;
+    font-weight: 700;
+    font-size: 18px;
+}
+.hel ol :hover{
+    text-decoration: underline;
+    color: orangered;
+    cursor: pointer;
+}
+.hel li{
+    margin-top: 20px;
+    margin-left: 80px;
+}
+.hel li :hover{
+    text-decoration: underline;
+    color: orangered;
+}
+.hel h4{
+    color: rgb(66, 66, 66);
+    font-size: 18px;
+}
+
+
+
+
